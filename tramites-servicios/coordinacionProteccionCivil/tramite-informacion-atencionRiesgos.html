@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <!-- Metadatos -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="H. Ayuntamiento de Isidro Fabela">
+  <meta name="keywords" content="Tramites, Servicios, Ayuntamiento, Isidro-Fabela">
+
+  <!-- BOOTSTRAP -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <!-- ESTILOS-CSS -->
+  <link rel="stylesheet" href="../../css/style_info.css">
+
+  <!-- TITULO -->
+  <title>H. Ayuntamiento Isidro Fabela | Tramites y Servicios</title>
+
+  <!-- FAVICON -->
+  <link rel="icon" type="image/x-icon" href="../../imagenes/icon.png">
+
+  <!-- Sweet Alert -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="http://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+
+  <!-- Javascript -->
+  <script type="text/javascript" src="../../js/tramite-beca.js"></script>
+</head>
+
+<body>
+
+  <!-- Barra de navegacion -->
+  <!-- <nav class="navbar navbar-expand-md sticky-top" style="background-color: #849c0c;">
+    <div class="container-fluid">
+      <div class="navbar-collapse">
+        <a class="navbar-brand" href="index.html">
+          <img src="imagenes/logo.png" alt="Logo de Isidro Fabela" width="110">
+          <span class="texto-navbar fs-5 text-dark fw-bold">| H. Ayuntamiento Isidro Fabela.</span>
+        </a>
+      </div>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-toggler"
+        aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbar-toggler">
+
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" id="objetivo"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" id="objetivo2"></a>
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </nav> -->
+
+  <nav class="navbar navbar-expand-md sticky-top" style="background-color: #849c0c;">
+    <div class="container-fluid container-barra">
+
+
+      <div class="imagen-navegador">
+
+        <a class="navbar-oculto" href="index.html">
+          <img src="../../imagenes/logo.png" alt="Logo de Isidro Fabela" width="110">
+        </a>
+
+
+      </div>
+
+
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-toggler"
+        aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+
+      <div class="collapse navbar-collapse" id="navbar-toggler">
+
+        <a class="navbar-brand" href="../../index.html">
+          <img src="../../imagenes/logo.png" alt="Logo de Isidro Fabela" width="110">
+          <span class="texto-navbar fs-5 text-dark fw-bold">| H. Ayuntamiento Isidro Fabela.</span>
+        </a>
+
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" id="objetivo"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-boton" id="objetivo2"></a>
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+
+
+
+  <!-- Seccion hero -->
+  <section class="hero">
+
+  </section>
+
+
+  <!-- --------informacion del tramite--------- -->
+
+  <!-- Titulo del tramite -->
+
+  <section class="d-flex flex-column justify-content-center align-items-center pt-4 m-auto" id="intro" style="width: 87%;">
+    <h1 class="p-3 fs-2 border-top border-3 rounded text-white  text-center" style="background-color: #6c7929;">
+      <p>Atención y prevención de riesgos</p>
+  </section>
+
+  <!-- descarga pdf -->
+  <section class="d-flex flex-column justify-content-center align-items-center pt-4 w-75 m-auto" id="intro">
+    <!-- <h1 class="p-2 fs-3 border-top border-3 rounded text-light text-center" style="background-color: #659a24;">
+      Tipo: Tramite|   
+      <a class="descarga-text text-white"
+        href="pdfs/Apoyo para la obtención de becas a nivel licenciatura.pdf">Imprimir
+        <i class="bi bi-printer"></i>
+      </a>
+    </h1> -->
+
+    <ul class="list-group list-group-flush lista-descargapdf">
+      <li class="list-group-item lista-li">
+        <span class="fs-5 text-dark">Tipo: <span class="tipo-tramite">tramite</span></span>
+      </li>
+      <li class="list-group-item lista-li">
+        <a class="descarga-text text-dark fs-5" href="pdfs/Apoyo para la obtención de becas a nivel licenciatura.pdf"><i
+            class="bi bi-printer"></i> Imprimir
+        </a>
+      </li>
+      <li class="list-group-item fs-5 lista-li"> <a href="subir-archivos-beca.html" id="hrefTramite">Realizar
+          tramite</a>
+      </li>
+      <li></li>
+    </ul>
+
+  </section>
+
+  <!-- ---------acordeon de tramite------ -->
+  <!-- primer acordeon -->
+  <section>
+    <!-- primer acordeon -->
+    <div class="acordeon d-flex justify-content-center align-items-center">
+      <div class="accordion card " id="accordionPanelsStayOpenExample">
+        <div class="accordion-item border border-success">
+          <h2 class="accordion-header">
+            <button class="accordion-button text-light" type="button" data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true"
+              aria-controls="panelsStayOpen-collapseOne" style="background-color: #659a24;">
+              <h6>Nombre</h6>
+            </button>
+          </h2>
+          <div id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show">
+            <div class="accordion-body">
+               Atención y Prevención de Riesgos
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="acordeon d-flex justify-content-center align-items-center">
+      <div class="accordion card " id="accordionPanelsStayOpenExample">
+        <div class="accordion-item border border-success">
+          <h2 class="accordion-header">
+            <button class="accordion-button text-light" type="button" data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseOnee" aria-expanded="true"
+              aria-controls="panelsStayOpen-collapseOnee" style="background-color: #659a24;">
+              <h6>DESCRIPCIÓN</h6>
+            </button>
+          </h2>
+          <div id="panelsStayOpen-collapseOnee" class="accordion-collapse collapse show">
+            <div class="accordion-body">
+              <p> Por medio de la solicitud ciudadana o riesgos identificados mediante el atlas de riesgos municipal,se
+                llevara a cabo visitas tecnicas en las cuales se determinan posibles riesgos que tengan impacto en eñ
+                entorno de las comunidades o personas involucradas ,se emitiran recomendaciones en su caso solicitar
+                apoyo a las instancias Municipales ,Estatales y Federales para mitigar los riesgos que se presenten. </p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- segundo acordeon -->
+    <div class="acordeon d-flex justify-content-center align-items-center">
+      <div class="accordion card " id="accordionPanelsStayOpenExample">
+        <div class="accordion-item border border-success">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed text-light" type="button" data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false"
+              aria-controls="panelsStayOpen-collapseTwo" style="background-color: #659a24;">
+              <h6>FUNDAMENTO LEGAL</h6>
+            </button>
+          </h2>
+          <div id="panelsStayOpen-collapseTwo" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              Titulo III,Capitulo Quinto ,Articulo 69,Fraccion I,inciso a ,Capitulo Sexto ,Articulo 84,81,fracciones
+              I,II,III,IV,Voy VI de la Ley Organica Municipal del Estado de Mexico y Municipios ,libro sexto del Codigo
+              Administrativo del Estado de Mexico ,Reglamento del Libro Sexto del Codigo Administrativo del Estado de
+              Mexico. Titulo Sexto ,capitulo Segundo Articulo 194,195 y 196 del Bandon Municipal Vigente.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- tercer acordeon -->
+    <div class="acordeon d-flex justify-content-center align-items-center">
+      <div class="accordion card " id="accordionPanelsStayOpenExample">
+        <div class="accordion-item border border-success">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed text-light" type="button" data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseTwoo" aria-expanded="false"
+              aria-controls="panelsStayOpen-collapseTwoo" style="background-color: #659a24;">
+              <h6>DOCUMENTO A OBTENER:</h6>
+            </button>
+          </h2>
+          <div id="panelsStayOpen-collapseTwoo" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              <p class="documento-titulo"> Dictamen de Riesgo</p>
+              <ul class="lista">
+                <li class="lista-titulo fw-bold fs-6">VIGENCIA DEL DOCUMENTO A OBTENER:</li>
+                <ul class="lista-secundario">
+                  <li class="lista-secundariados">Hasta que se repare el daño.</li>
+                </ul>
+              </ul>  
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="acordeon d-flex justify-content-center align-items-center">
+      <div class="accordion card " id="accordionPanelsStayOpenExample">
+        <div class="accordion-item border border-success">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed text-light" type="button" data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseThree" aria-expanded="false"
+              aria-controls="panelsStayOpen-collapseThree" style="background-color: #659a24;">
+              <h6>CASOS EN LOS QUE EL TRÁMITE DEBE REALIZARSE</h6>
+            </button>
+          </h2>
+          <div id="panelsStayOpen-collapseThree" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              En los casos que se detecten posibles daños estructurales ocasionados por fenomenos naturales (sismos) por
+              antiguedad ,fallas constructivas o aquellas causados o provocados de manera accidental o internacional
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- cuarto acordeon -->
+    <div class="acordeon d-flex justify-content-center align-items-center">
+      <div class="accordion card " id="accordionPanelsStayOpenExample">
+        <div class="accordion-item border border-success">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed text-light" type="button" data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseFor" aria-expanded="false"
+              aria-controls="panelsStayOpen-collapseFor" style="background-color: #659a24;">
+              <h6>REQUISITOS</h6>
+            </button>
+          </h2>
+          <div id="panelsStayOpen-collapseFor" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              <ul class="lista">
+                <li class="lista-titulo fw-bold fs-6">PERSONAS FISICAS:</li>
+                <ul class="lista-secundario">
+                  <li class="lista-secundariados">Solicitud por escrito a la Coordinadora Municipal de Protección Civil, T.U.M Blanca Estela Oliva Canelo. Vía telefónica, donde se describa el riesgo que se identifica.</li>
+                    <li class="fudamento-top-subrayado text-decoration-underline">FUNDAMENTO JURÍDICO-ADMINISTRATIVO:</li>
+                  <li class="">Artículo 8 de la Constitución Política de los Estados Unidos Mexicanos. Los documentos se resguardan en el archivo de la dependencia.</li>
+                </ul>
+
+                <li class="lista-titulo fw-bold fs-6">PERSONAS JURÍDICAS COLECTIVAS:</li>
+                <ul class="lista-secundario">
+                  <li class="lista-secundariados">Solicitud por escrito a la Coordinadora Municipal de Protección Civil, T.U.M Blanca Estela Oliva Canelo. Vía telefónica, donde se describa el riesgo que se identifica.</li>
+                    <li class="fudamento-top-subrayado text-decoration-underline">FUNDAMENTO JURÍDICO-ADMINISTRATIVO:</li>
+                  <li class="">Artículo 8 de la Constitución Política de los Estados Unidos Mexicanos. Los documentos se resguardan en el archivo de la dependencia.</li>
+                </ul>
+
+                <li class="lista-titulo fw-bold fs-6">INSTITUCIONES PÚBLICAS:</li>
+                <ul class="lista-secundario">
+                  <li class="lista-secundariados">Solicitud por escrito a la Coordinadora Municipal de Protección Civil, T.U.M Blanca Estela Oliva Canelo. Vía telefónica, donde se describa el riesgo que se identifica.</li>
+                    <li class="fudamento-top-subrayado text-decoration-underline">FUNDAMENTO JURÍDICO-ADMINISTRATIVO:</li>
+                  <li class="">Artículo 8 de la Constitución Política de los Estados Unidos Mexicanos. Los documentos se resguardan en el archivo de la dependencia.</li>
+                </ul>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="acordeon d-flex justify-content-center align-items-center">
+      <div class="accordion card " id="accordionPanelsStayOpenExample">
+        <div class="accordion-item border border-success">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed text-light" type="button" data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseFive" aria-expanded="false"
+              aria-controls="panelsStayOpen-collapseFive" style="background-color: #659a24;">
+              <h6>PLAZO MÁXIMO DE
+                RESPUESTA</h6>
+            </button>
+          </h2>
+          <div id="panelsStayOpen-collapseFive" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              5 minutos
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="acordeon d-flex justify-content-center align-items-center">
+      <div class="accordion card " id="accordionPanelsStayOpenExample">
+        <div class="accordion-item border border-success">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed text-light" type="button" data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseSix" aria-expanded="false"
+              aria-controls="panelsStayOpen-collapseSix" style="background-color: #659a24;">
+              <h6>COSTO</h6>
+            </button>
+          </h2>
+          <div id="panelsStayOpen-collapseSix" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              Gratuito.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="acordeon d-flex justify-content-center align-items-center">
+      <div class="accordion card " id="accordionPanelsStayOpenExample">
+        <div class="accordion-item border border-success">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed text-light" type="button" data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseSeven" aria-expanded="false"
+              aria-controls="panelsStayOpen-collapseSeven" style="background-color: #659a24;">
+              <h6>CRITERIOS DE RESOLUCIÓN DEL TRÁMITES</h6>
+            </button>
+          </h2>
+          <div id="panelsStayOpen-collapseSeven" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              Se lleva a cabo la inspeccion del Riesgo ,se genera la evaluacion ,se emiten las recomendaciones e
+              implementan las medidas de seguridad para la prevncion del riesgo ,segun sea el caso se gestiona ante las
+              instancias Municipales,Estatales y Federales
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="acordeon d-flex justify-content-center align-items-center">
+      <div class="accordion card " id="accordionPanelsStayOpenExample">
+        <div class="accordion-item border border-success">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed text-light" type="button" data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseEigth" aria-expanded="false"
+              aria-controls="panelsStayOpen-collapseEigth" style="background-color: #659a24;">
+              <h6>DEPENDENCIA U ORGANISMO</h6>
+            </button>
+          </h2>
+          <div id="panelsStayOpen-collapseEigth" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              <p class="dependencia-titulo">COORDINACIÓN MUNICIPAL DE PROTECCION CIVIL</p>
+              <ul class="lista">
+                <li class="lista-titulo fw-bold fs-6">UNIDAD ADMINISTRATIVA RESPONSABLE:</li>
+                <ul class="lista-secundario">
+                  <li class="lista-secundariados">Coordinacion Municipal de Proteccion Civil</li>
+                </ul>
+                <li class="lista-titulo fw-bold fs-6">TITULAR DE LA DEPENDENCIA:</li>
+                <ul class="lista-secundario">
+                  <li class="lista-secundariados">T.U.M Blanca Estela Oliva Canelo</li>
+                </ul>
+                <li class="lista-titulo fw-bold fs-6">DOMICILIO:</li>
+                <ul class="lista-secundario">
+                  <li class="lista-secundariados">Calle: Av. Constitución</li>
+                  <li class="lista-secundariados">NO. INT. Y EXT.: N/A</li>
+                  <li class="lista-secundariados">COLONIA: Laureles</li>
+                  <li class="lista-secundariados">MUNICIPIO: Isidro Fabela</li>
+                  <li class="lista-secundariados">CP: 54483</li>
+                  <li class="lista-secundariados">HORARIO Y DIAS DE ATENCIÓN: De Lunes a Viernes De 09:00 horas a 18:00
+                    horas</li>
+                </ul>
+                <li class="lista-titulo fw-bold fs-6">CONTACTO:</li>
+                <ul class="lista-secundario">
+                  <li class="lista-secundariados">Telefono: 5589946713</li>
+                  <li class="lista-secundariados">Correo: proteccion.civil@isidrofabela.gob.mx</li>
+                </ul>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="acordeon d-flex justify-content-center align-items-center">
+      <div class="accordion card " id="accordionPanelsStayOpenExample">
+        <div class="accordion-item border border-success">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed text-light" type="button" data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseDiez" aria-expanded="false"
+              aria-controls="panelsStayOpen-collapseDiez" style="background-color: #659a24;">
+              <h6>OTRAS OFICINAS QUE PRESTAN EL SERVICIO</h6>
+            </button>
+          </h2>
+          <div id="panelsStayOpen-collapseDiez" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              Ninguna.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="acordeon d-flex justify-content-center align-items-center">
+      <div class="accordion card " id="accordionPanelsStayOpenExample">
+        <div class="accordion-item border border-success">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed text-light" type="button" data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseOnce" aria-expanded="false"
+              aria-controls="panelsStayOpen-collapseOnce" style="background-color: #659a24;">
+              <h6>PREGUNTAS FRECUENTES</h6>
+            </button>
+          </h2>
+          <div id="panelsStayOpen-collapseOnce" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              <ul class="lista">
+                <li class="lista-titulo fw-bold fs-6">¿En cuánto tiempo tengo el apoyo?</li>
+                <ul class="lista-secundario">
+                  <li class="lista-secundariados">El apoyo es inmediato, de acuerdo al tipo de riesgo.</li>
+                </ul>
+                <li class="lista-titulo fw-bold fs-6">¿Cuándo se requiere una verificación de análisis de riesgos?</li>
+                <ul class="lista-secundario">
+                  <li class="lista-secundariados">Cuando se detecte alguna fisura, en castillos, trabes o losas en la estructura de cualquier inmueble.</li>
+                </ul>
+                <li class="lista-titulo fw-bold fs-6">¿Qué pasa si se detecta que existe algún riesgo?</li>
+                <ul class="lista-secundario">
+                  <li class="lista-secundariados">Se informa a todos los presentes que deben evacuar el lugar, hasta que correspondiente determine si el lugar es seguro.</li>
+                </ul>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Pie de pagina (footer) -->
+
+  <footer class="seccion-oscura d-flex flex-column align-items-center justify-content-center">
+    <div class="container text-center proyectos-contenedor">
+      <div class="row">
+
+        <!-- Direccion -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <h3>Dirección:</h3>
+          <p>AV. CONSTITUCIÓN N° 1 COL. LAURELES, ISIDRO FABELA, ESTADO DE MÉXICO., Estado de México, Mexico, 54480</p>
+        </div>
+
+        <!-- Contacto -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <h3>Contactanos:</h3>
+          <p>Tel: 55 8994 7131
+            presidencia@isidrofabela.gob.mx</p>
+        </div>
+
+        <!-- Horarios -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <h3>Horarios:</h3>
+          <p>Lunes a viernes de: 8p.m. a 5p.m.<br>
+            Sabados de: 8p.m. a 2p.m.<br>
+            Domingos Cerrado</p>
+        </div>
+
+        <!-- Redes Sociales -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <h3>Nuestras Redes</h3>
+          <div class="iconos-redes-sociales d-flex flex-wrap align-items-center justify-content-center">
+            <a href="https://www.facebook.com/GobiernoMunicipalIsidroFabela?ref=embed_page" target="_blank"
+              rel="noopener noreferrer" title="Gobierno Municipal Isidro Fabela">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.facebook.com/IMCUFIDEIsidroFabela2/?ref=embed_page" target="_blank"
+              rel="noopener noreferrer" title="Instituto Municipal de Cultura Física y Deporte de Isidro Fabela. ">
+              <i class="bi bi-dribbble"></i>
+            </a>
+            <a href="https://www.facebook.com/SistemaDIFIsidroFabela/?ref=embed_page" target="_blank"
+              rel="noopener noreferrer" title="DIF Isidro Fabela">
+              <i class="bi bi-people-fill"></i>
+            </a>
+            <!-- <a href="mailto:janedoe@micorreo.com" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-envelope"></i>
+            </a> -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
